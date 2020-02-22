@@ -65,6 +65,6 @@
 - W16 - 15/6
   - Project evaluation.
 
-- W16 - 22/6
+- W17 - 22/6
   - Project evaluation.
 
