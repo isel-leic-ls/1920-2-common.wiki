@@ -20,7 +20,7 @@ Example:
 
 ## LI42D
 
-* g01 - lfmartins98
+* g01 - available, edit with GitHub usernames.
 * g02 - available, edit with GitHub usernames.
 * g03 - available, edit with GitHub usernames.
 * g04 - available, edit with GitHub usernames.
