@@ -6,7 +6,7 @@ Example:
 ## LI41D
 
 * g01 - xploitedd, GenericDrugs, BinaryEnigma01
-* g02 - available, edit with GitHub usernames.
+* g02 - zathh, Pitajoo, Baitle
 * g03 - available, edit with GitHub usernames.
 * g04 - available, edit with GitHub usernames.
 * g05 - available, edit with GitHub usernames.
