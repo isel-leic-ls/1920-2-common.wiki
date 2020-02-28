@@ -35,7 +35,7 @@ Example:
 
 ## LI41N
 
-* g01 - miguelptome
+* g01 - miguelptome, CarlosVazAlves
 * g02 - available, edit with GitHub usernames.
 * g03 - available, edit with GitHub usernames.
 * g04 - available, edit with GitHub usernames.
