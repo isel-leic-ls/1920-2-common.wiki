@@ -7,7 +7,7 @@ Example:
 
 * g01 - xploitedd, GenericDrugs, BinaryEnigma01
 * g02 - zathh, Pitajoo, Baitle
-* g03 - Fouto99, Filipe-Mendes, Alexandre-Santos
+* g03 - Fouto99, Filipe-Mendes, Alexandre-Rocha
 * g04 - DiogoChirondio, pedrhcorreia, BlastedCore
 * g05 - available, edit with GitHub usernames.
 * g06 - AdrVB, Francisco46018,  inesmestre
