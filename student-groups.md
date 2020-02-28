@@ -41,7 +41,7 @@ Example:
 * g04 - available, edit with GitHub usernames.
 * g05 - available, edit with GitHub usernames.
 * g06 - available, edit with GitHub usernames.
-* g07 - available, edit with GitHub usernames.
+* g07 - davidbrazuna
 * g08 - available, edit with GitHub usernames.
 * g09 - available, edit with GitHub usernames.
 * g10 - available, edit with GitHub usernames.
