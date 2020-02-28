@@ -31,7 +31,7 @@ Example:
 * g09 - available, edit with GitHub usernames.
 * g10 - available, edit with GitHub usernames.
 * g11 - available, edit with GitHub usernames.
-* g12 - available, edit with GitHub usernames.
+* g12 - nrcardeal, joanacampos3799, carolinacouto98.
 
 ## LI41N
 
