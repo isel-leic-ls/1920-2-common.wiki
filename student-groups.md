@@ -13,7 +13,7 @@ Example:
 * g06 - AdrVB, Francisco46018,  inesmestre
 * g07 - AAAA7-v1, oniot, Bonacho17
 * g08 - TiagoMMDavid, PTKickass, dvsshadow
-* g09 - available, edit with GitHub usernames.
+* g09 - TiagoPereira06
 * g10 - available, edit with GitHub usernames.
 * g11 - available, edit with GitHub usernames.
 * g12 - available, edit with GitHub usernames.
