@@ -14,7 +14,7 @@ Example:
 * g07 - AAAA7-v1, oniot, Bonacho17
 * g08 - TiagoMMDavid, PTKickass, dvsshadow
 * g09 - TiagoPereira06
-* g10 - Patcheco17 , TiagoMateus7
+* g10 - Patcheco17 , TiagoMateus7 , bullycow
 * g11 - available, edit with GitHub usernames.
 * g12 - available, edit with GitHub usernames.
 
