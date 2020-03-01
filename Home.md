@@ -6,4 +6,4 @@
 
 [Student Groups](student-groups)
 
-[Phase-0](phase-0)
+[Phase 0](phase-0)
