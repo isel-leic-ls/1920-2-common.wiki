@@ -26,7 +26,7 @@ Perform the following operations **only once** for each group:
 
 ## Create tag
 
-1. Create a *tag* with the identifier 0.0.0 and publish it to the group repo
+1. Create a *tag* with the identifier `0.0.0` and publish it to the group repo
   * `git tag -a 0.0.0 -m "Version 0.0.0"`. 
   * `git push origin 0.0.0`.
   * Performed only once per group.
