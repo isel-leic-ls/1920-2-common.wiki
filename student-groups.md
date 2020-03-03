@@ -9,7 +9,7 @@ Example:
 * g02 - zathh, Pitajoo, Baitle
 * g03 - Fouto99, Filipe-Mendes, Alexandre-Rocha
 * g04 - DiogoChirondio, pedrhcorreia, BlastedCore
-* g05 - inesfasilva, patriciampereira
+* g05 - inesfasilva, patriciampereira, McDottie
 * g06 - AdrVB, Francisco46018,  inesmestre
 * g07 - AAAA7-v1, oniot, Bonacho17
 * g08 - TiagoMMDavid, PTKickass, dvsshadow
