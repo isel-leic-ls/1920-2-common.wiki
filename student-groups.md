@@ -12,38 +12,18 @@ Example:
 * g05 - inesfasilva, patriciampereira, McDottie
 * g06 - AdrVB, Francisco46018,  inesmestre
 * g07 - AAAA7-v1, oniot, Bonacho17
-* g08 - TiagoMMDavid, PTKickass, dvsshadow
-* g09 - TiagoPereira06
-* g10 - Patcheco17 , TiagoMateus7 , bullycow
-* g11 - available, edit with GitHub usernames.
-* g12 - available, edit with GitHub usernames.
 
 ## LI42D
 
-* g01 - lfmartins98
-* g02 - available, edit with GitHub usernames.
-* g03 - available, edit with GitHub usernames.
-* g04 - available, edit with GitHub usernames.
-* g05 - TopCape, Jarbounds, RubenDays
-* g06 - available, edit with GitHub usernames.
-* g07 - RainPumpkin, expert-survival
-* g08 - available, edit with GitHub usernames.
-* g09 - available, edit with GitHub usernames.
-* g10 - available, edit with GitHub usernames.
-* g11 - available, edit with GitHub usernames.
-* g12 - nrcardeal, joanacampos3799, carolinacouto98.
+* g08 - TiagoMMDavid, PTKickass, dvsshadow
+* g09 - TiagoPereira06
+* g10 - Patcheco17 , TiagoMateus7 , bullycow
+* g11 - lfmartins98
+* g12 - TopCape, Jarbounds, RubenDays
+* g13 - RainPumpkin, expert-survival
+* g14 - nrcardeal, joanacampos3799, carolinacouto98.
 
 ## LI41N
 
 * g01 - miguelptome, CarlosVazAlves
-* g02 - available, edit with GitHub usernames.
-* g03 - available, edit with GitHub usernames.
-* g04 - available, edit with GitHub usernames.
-* g05 - available, edit with GitHub usernames.
-* g06 - available, edit with GitHub usernames.
-* g07 - davidbrazuna
-* g08 - available, edit with GitHub usernames.
-* g09 - available, edit with GitHub usernames.
-* g10 - available, edit with GitHub usernames.
-* g11 - available, edit with GitHub usernames.
-* g12 - available, edit with GitHub usernames.
+* g02 - davidbrazuna
