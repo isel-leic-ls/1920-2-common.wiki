@@ -12,7 +12,7 @@ Example:
 * g05 - inesfasilva, patriciampereira, McDottie
 * g06 - AdrVB, Francisco46018,  inesmestre
 * g07 - AAAA7-v1, oniot, Bonacho17
-* g15 - edit
+* g15 - zepi28, diogommonteiro, beatrizctgoncalves
 * g16 - edit
 
 ## LI42D
