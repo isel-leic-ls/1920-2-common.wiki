@@ -23,7 +23,8 @@ Example:
 * g11 - lfmartins98
 * g12 - TopCape, Jarbounds, RubenDays
 * g13 - RainPumpkin, expert-survival
-* g14 - nrcardeal, joanacampos3799, carolinacouto98.
+* g14 - nrcardeal, joanacampos3799, carolinacouto98
+* g17 - 
 
 ## LI41N
 
