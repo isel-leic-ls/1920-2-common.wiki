@@ -20,7 +20,7 @@ Example:
 * g08 - TiagoMMDavid, PTKickass, dvsshadow
 * g09 - TiagoPereira06
 * g10 - Patcheco17 , TiagoMateus7 , bullycow
-* g11 - lfmartins98
+* g11 - lfmartins98, jcarapinha, guiealves
 * g12 - TopCape, Jarbounds, RubenDays
 * g13 - RainPumpkin, expert-survival
 * g14 - nrcardeal, joanacampos3799, carolinacouto98
