@@ -13,7 +13,7 @@ Example:
 * g06 - AdrVB, Francisco46018,  inesmestre
 * g07 - AAAA7-v1, oniot, Bonacho17
 * g15 - zepi28, diogommonteiro, beatrizctgoncalves
-* g16 - edit
+* g16 - PedroBarracas, ddz99, VolafV
 
 ## LI42D
 
