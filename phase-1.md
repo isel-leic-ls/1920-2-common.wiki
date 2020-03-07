@@ -130,7 +130,7 @@ See [docs](https://github.com/isel-leic-ls/1920-2-common/tree/master/docs) for a
 
 ## Report
 
-The phase 1 delivery must include a technical report, present in the repository, using the markdown format.
+The phase 1 delivery must include a technical report, present in the repository `docs` folder, using the following [template](https://github.com/isel-leic-ls/1920-2-common/blob/master/docs/templates/tech-report-phase-1.md).
 
 ## Delivery date ##
 
