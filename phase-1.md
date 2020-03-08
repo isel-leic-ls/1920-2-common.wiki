@@ -25,7 +25,7 @@ It is characterized by:
   * The same label can be associated to zero or more rooms.
   * A room can have zero or more labels.
 
-* An _user_ is to a person that can book rooms
+* An _user_ is a person that can book rooms
   * It has a non-unique name.
   * It has an unique email.
 
