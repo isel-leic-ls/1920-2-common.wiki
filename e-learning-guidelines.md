@@ -1,14 +1,14 @@
 # E-learning guide
 
-This document contains a set of guidelines on the proper use of the e-learning tools available.
+This document contains a set of guidelines on the proper use of the available e-learning tools.
 
-Post any question about this guide on [GitHub issues](https://github.com/isel-leic-ls/1920-2-common/issues).
+Post any question about this guide as a [GitHub issue](https://github.com/isel-leic-ls/1920-2-common/issues).
 
 ## Slack
 
 The Slack workspace is named `isel-leic-ls` and the invitation URL is available on [Moodle](https://1920moodle.isel.pt) (see "avisos").
 
-This Slack workspace will only be monitored by the teaching staff during the scheduled lecture hours or eventual additional _office-hours_ (i.e. extra time slots booked outside the regular scheduled lecture hours).
+This Slack workspace will only be monitored by the teaching staff during the scheduled lecture hours and eventual additional _office-hours_ (i.e. extra time slots booked outside the regular scheduled lecture hours).
 
 The available channels are:
 
@@ -22,7 +22,7 @@ The available channels are:
 
 Use [GitHub issues](https://github.com/isel-leic-ls/1920-2-common/issues) on the common repository to request help that can be handled asynchronously:
 
-* Note that the GitHub issues are public and viewable by all class members. Use them mainly for questions that are relevant to the overall community. An example are questions about the project requirements or about the used tools.
+* Note that the GitHub issues are public and viewable by all class members. Use them mainly for questions that are relevant to the overall community. An example are questions about project requirements or about used tools.
 
 * Do not include private information.
 
@@ -33,19 +33,19 @@ Use [GitHub issues](https://github.com/isel-leic-ls/1920-2-common/issues) on the
 We will use the [Colibri](https://videoconf-colibri.zoom.us) service, based on the Zoom platform, to host and run remote lectures and meetings.
 There will be two meeting types:
 
-* Global lectures, used by the teaching staff to address all students (e.g. present a new subject or answers general questions). The links to these meetings will be publish via [Moodle](https://1920moodle.isel.pt) and via Slack.
+* Lectures, used by the teaching staff to address all students (e.g. present a new subject or answers general questions). The links to these meetings will be publish via [Moodle](https://1920moodle.isel.pt) and via Slack.
 
 * Per-group meetings. These meetings should be requested by the students, during the scheduled lecture periods (or additional office-hours), by sending a message to the private Slack group channel, and including the Colibri/Zoom meeting link.
 
 ### Attending a lecture or meeting
 
-* After obtaining the meeting URL, just click it or use it in a browser. This will typically ask permission to launch the `zoom.us`, or install if that wasn't done before. Unfortunately, the dedicated Zoom application is required to attend Colibri/Zoom meetings.
+* After obtaining the meeting URL, just click on it or use it in a browser. This will typically ask permission to launch the `zoom.us` application, or install if that wasn't done before. Unfortunately, this dedicated Zoom application is required to attend Colibri/Zoom meetings.
 
 * The first time the Zoom application is used, you will have the opportunity to check and/or configure audio settings.
 
-* **Do not login into Colibri/Zoom** before attending a lecture or meeting.
+* **Do not login into Colibri/Zoom** before attending a lecture or meeting. No authentication is required to attend a meeting, given its link.
 
-* When joining a meeting keep **the speaker muted** and the **your video camera turned off** (see lower toolbar). Un-mute speaker and turn-on video camera only upon host indication.
+* When joining a meeting keep the **speaker muted** and the **video camera turned off** (see lower toolbar). Un-mute speaker and turn-on video camera only upon host indication.
 
 ### Requesting a meeting
 
