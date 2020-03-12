@@ -2,6 +2,8 @@
 
 This document contains a set of guidelines on the proper use of the e-learning tools available.
 
+Post any question about this guide on [GitHub issues](https://github.com/isel-leic-ls/1920-2-common/issues).
+
 ## Slack
 
 The Slack workspace is named `isel-leic-ls` and the invitation URL is available on [Moodle](https://1920moodle.isel.pt) (see "avisos").
@@ -49,9 +51,8 @@ There will be two meeting types:
 
 * Login into Zoom, using the SSO (Single-Sign-On) authentication method, the `videoconf-colibri.zoom.us` company domain, and the IPL identity provider. Use your IPL email credentials.
 
-* Use the per-group private channel to request a meeting. 
+* Use Slack's per-group private channel to request a meeting. 
 Always include a _personal meeting URL_:
     * Select "My Personal Meeting" on the top left corner.
     * Select "Show Meeting Invitation"
     * Use URL after "Join from PC, Mac, Linux, iOS or Android:..."
-    
