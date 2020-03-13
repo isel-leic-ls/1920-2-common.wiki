@@ -43,9 +43,9 @@ There will be two meeting types:
 
 * The first time the Zoom application is used, you will have the opportunity to check and/or configure audio settings.
 
-* **Do not login into Colibri/Zoom** before attending a lecture or meeting. No authentication is required to attend a meeting, given its link.
+* **Do not login into Colibri/Zoom** before attending a lecture or meeting, to avoid using Colibri licenses. No authentication is required to attend a meeting, given its link.
 
-* When joining a meeting keep the **speaker muted** and the **video camera turned off** (see lower toolbar). Un-mute speaker and turn-on video camera only upon host indication.
+* When joining a meeting keep the **speaker muted** and the **video camera turned off** (see lower toolbar), namely to avoid adding additional load to the Zoom system. Un-mute speaker and turn-on video camera only upon host indication.
 
 ### Requesting a meeting
 
