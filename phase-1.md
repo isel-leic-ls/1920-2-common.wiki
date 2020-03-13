@@ -61,6 +61,7 @@ For phase 1, the management application must support the following commands.
   * `name` - the rooms's name.     
   * `description` - the rooms's description.
   * `location` - the room's location.
+  * `capacity` - the room's person capacity.
   * `label` - the set of labels for the room.
 
   This command returns the room's unique identifier.
