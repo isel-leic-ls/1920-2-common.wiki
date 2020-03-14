@@ -26,7 +26,7 @@ Use [GitHub issues](https://github.com/isel-leic-ls/1920-2-common/issues) on the
 
 * Do not include private information.
 
-* Always include a label with the class section ("turma") - see the available labels.
+* Always include your class section ("turma") in the issue description.
 
 ##  Colibri - Zoom
 
