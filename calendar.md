@@ -1,8 +1,16 @@
+## Updates
+
+### 2020/03/26
+
+* The phase 1 delivery date was moved one week ahead. However phase 2 publication date will remain the same.
+* On week 9 we will still have the phase 2 demonstrations.
+* On week 9 or week 10 we will still have the individual evaluations, done remotely.
+
 ## Important dates
 
 * Group definition, until 3 March.
 * Phase 0: publication on 2 March, delivery on 7 March (end of week 2).
-* Phase 1: publication on 9 March, delivery on 28 March (end of week 5).
+* Phase 1: publication on 9 March, delivery on ~28 March (end of week 5)~ 4 April (end of week 6).
 * Phase 2: publication on 30 March, delivery on 25 April (end of week 8).
 * Phase 3: publication on 4 May, delivery on 23 May (end of week 12).
 * Phase 4: publication on 25 May, delivery on 13 June (end of week 15).
