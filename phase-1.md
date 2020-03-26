@@ -135,4 +135,4 @@ The phase 1 delivery must include a technical report, present in the repository 
 
 ## Delivery date ##
 
-The project must be delivery until March 28 (end of week 5), via the creation of a `0.1.0` tag on the GitHub repository.
+The project must be delivery until ~March 28 (end of week 5)~ April 4 (end of week 6), via the creation of a `0.1.0` tag on the GitHub repository.
