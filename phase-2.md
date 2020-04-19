@@ -55,6 +55,15 @@ If this header is absent, then the representation is written into the standard o
   * `capacity` - if present, then only returns rooms allowing at least `capacity` persons.
   * `label` - if present, then only returns rooms with the provided label. Can appear more than once.
 
+## Report ##
+
+The technical report created for phase 1 should be updated and/or extended with the relevant technical information.
+The sections developed for phase 1 can be improved or changed.
+There should **not** be a separate report for phase 2.
+The goal is to have a single report, updated through all the project phases.
+
+There isn't any template for phase 2.
+
 ## Delivery date ##
 
 The phase 2 must be delivered until the end of week 8 (25 April), via the creation of a 0.2.0 tag on the GitHub repository.
