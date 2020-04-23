@@ -46,10 +46,13 @@
   - Phase 2 delivery.
 
 - W9 - 27/04
-  - Project demonstrations and evaluations.
+  - Project demonstrations on Thursday.
+  - Introduction to the Web architecture and the HTTP protocol. 
+  - Holiday on Friday.
 
-- W10 - 4/5
-  - Introduction to the Web architecture and the HTTP protocol.
+- W10 - 4/5 
+  - Evaluations on Thursday.
+  - Project demonstrations on Thursday.
   - Phase 3.
 
 - W11 - 11/5
