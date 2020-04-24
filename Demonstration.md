@@ -13,7 +13,7 @@ Each group will have a maximum of 15 minutes for their demonstration.
 1. Start the application without any parameters and execute the following commands from inside the application.
 1. Create two labels projetor and ac
 1. List all labels in `text/plain`
-1. Create two rooms, one with the two labels and another with the label projetor
+1. Create two rooms, one with the two labels and another with the label projetor and a capacity of twenty
 1. Get the details of the room with two labels in `text/html` format and output it to a file. Open the resulting file in a browser.
 1. List all rooms, for each one of the following formats:
     * `text/plain` - output directly to the console.
