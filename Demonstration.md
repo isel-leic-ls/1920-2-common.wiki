@@ -18,20 +18,19 @@ Each group will have a maximum of 15 minutes for their demonstration.
 1. List all rooms, for each one of the following formats:
     * `text/plain` - output directly to the console.
     * `text/html` - output to a file. Open the resulting files in a browser.
-1. Create two users 
-1. List all users in `text/plain`
+1. Create user Miguel
 1. Try to create a booking with a duration of two hours and four minutes
-1. Create a booking for today with a duration of two hours
-1. Try to create a booking that overlaps the previous one
-1. Create a booking for tomorrow with a duration of thirty minutes in the room with two labels
-1. List all bookings in `text/plain`
+1. Create a booking for today with a duration of two hours for Miguel
+1. Try to create a booking for Miguel that overlaps the previous one
+1. Create a booking for tomorrow with a duration of thirty minutes in the room with two labels for Miguel
+1. List all bookings of Miguel in `text/plain`
 1. Create a room with a capacity of twenty and the label projetor
 
 Use the format `text/plain` in the next commands
 
-21. List all rooms with the labels projetor and ac
+20. List all rooms with the labels projetor and ac
 1. List all rooms with the label projetor and a capacity of twenty
 1. List all rooms available on the period starting at tomorrow with a duration of thirty minutes with the label projetor.
 1. Delete the last created booking
-1. List all bookings
+1. List all bookings of Miguel in `text/plain`
 1. Exit the application.
