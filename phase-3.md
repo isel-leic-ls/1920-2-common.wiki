@@ -30,7 +30,7 @@ For instance, the document returned on a successful `GET` to `/labels/{lid}` mus
 
 * All the representations must include a link to the root (home) representation.
 
-![Link graph](https://docs.google.com/drawings/d/1j1nMBhcW0y8vgkrgnTTSc1jhQ_lafOp05L6EgB1vP_o/edit?usp=sharing)
+![Link graph](https://docs.google.com/drawings/d/e/2PACX-1vQPP1ygT2DvlhHxiN-l20HkIoPdHY1cN1BKqq0sizwYUE6O6R9PzmKU8s6_Bn1sO9-BDETUw-5RvP7j/pub?w=1367&h=812)
 (Click [here]() for a bigger picture)
 ## Delivery
 
