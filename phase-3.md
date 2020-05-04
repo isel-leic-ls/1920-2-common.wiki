@@ -32,6 +32,9 @@ For instance, the document returned on a successful `GET` to `/labels/{lid}` mus
 
 ![Link graph](https://docs.google.com/drawings/d/e/2PACX-1vQPP1ygT2DvlhHxiN-l20HkIoPdHY1cN1BKqq0sizwYUE6O6R9PzmKU8s6_Bn1sO9-BDETUw-5RvP7j/pub?w=1367&h=812)
 (Click [here](https://docs.google.com/drawings/d/e/2PACX-1vQPP1ygT2DvlhHxiN-l20HkIoPdHY1cN1BKqq0sizwYUE6O6R9PzmKU8s6_Bn1sO9-BDETUw-5RvP7j/pub?w=2051&h=1218) for a bigger picture)
+
+**Note** - The document returned on a successful `GET` to `/rooms/search` should contain an HTML Form to collect the search parameters from the user.
+
 ## Delivery
 
 This project phase must be delivery until May 23 (end of week 12), via the creation of a 0.3.0 tag on the GitHub repository.
