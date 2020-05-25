@@ -51,6 +51,5 @@ For this last phase, the project should stop relying on locally stored *vendor* 
 
 ### Delivery
 
-The completed project must be delivery until June 13 (end of week 15), via the creation of a `1.0.0` tag on the GitHub repository. 
-Improvements will be accepted until June 20, via the creation of `1.*.0` tags (functionality additions) or `1.0.*` tags (error fixes).
-The final project evaluations will start on June 15.
+The completed project must be delivery until June 20 (end of week 16), via the creation of a `1.0.0` tag on the GitHub repository. 
+The final project evaluations will start on June 22.
