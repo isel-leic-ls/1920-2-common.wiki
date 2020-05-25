@@ -31,19 +31,26 @@ Host the application on the [Heroku](https://www.heroku.com/).
 ### Resource creation via the HTTP interface
 
 The main goal for this requirement is to add support for the commands with `POST` method in the HTTP interface.
-For that, the representations for the following resources should be augmented with HTML forms:
+For that, the following changes should be made.
 
-* `/rooms` - form to add a new room. 
-* `/rooms/{rid}` - form to associate a label to the room with `rid`.
-* `/rooms/{rid}/bookings` - form to add a new booking.
-* `/labels` - form to add a new label.
+* Resource `/rooms/create`, allowing the following methods:
+  * `GET` method - returns a representation with a creation HTML form.
+  * `POST` method - creates a new room. When successful, redirects to the room detail. If an error occurs, returns creation HTML form with error information. 
+
+* Resources `/rooms/{rid}/bookings/create`, allowing the following methods:
+  * `GET` method - returns a representation with a creation HTML form.
+  * `POST` method - creates a new booking. When successful, redirects to the booking detail. If an error occurs, returns creation HTML form with error information.
+
+* Resource `/users/create`, with a similar behaviour.
+
+* Resource `/labels/create`, with a similar behavior.
 
 Each one of these forms must, when submitted, send a POST request to the associated resource path. 
 For instance:
-* The representation returned on a `GET /rooms` request should contain a form with all the fields required to create a room.
-* This form, when submitted, must send a `POST` request to `/rooms` containing these fields in the body.
-* If the `POST` request is successful, i.e. a new room was created, its response should be a `303 See Other` with the `Location` header pointing to the created project (e.g. `/rooms/1`).
-
+* The representation returned on a `GET /rooms/create` request should contain a form with all the fields required to create a room.
+* This form, when submitted, must send a `POST` request to `/rooms/create` containing these fields in the body.
+* If the `POST` request is successful, i.e. a new room was created, its response should be a `303 See Other` with the `Location` header pointing to the created room (e.g. `/rooms/1`). 
+Otherwise, it should be a form with added error information.
 
 ### Dependency management
 
