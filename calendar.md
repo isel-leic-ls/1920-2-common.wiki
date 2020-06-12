@@ -71,10 +71,18 @@
 
 - W15 - 8/6
   - Phase 4.
-  - Phase 4 delivery.
+  - ~Phase 4 delivery.~
 
 - W16 - 15/6
-  - Project evaluation.
+  - Phase 4.
+  - Phase 4 delivery.
 
 - W17 - 22/6
   - Project evaluation.
+
+- W18 - 29/6
+  - Project evaluation.
+
+- W19 - 6/7
+  - Project evaluation.
+
