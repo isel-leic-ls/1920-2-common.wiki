@@ -10,7 +10,7 @@
 
 ## Friday, 2020/06/26
 
-* 17:00-18:30 - available, edit with group number
+* 17:00-18:30 - Grupo 01.
 * 18:30-20:00 - available, edit with group number
 
 ## Thursday, 2020/07/02
