@@ -2,7 +2,7 @@
 
 ## Thursday, 2020/06/25
 
-* 09:30-11:00 - available, edit with group number
+* 09:30-11:00 - Grupo 05.
 * 11:00-12:30 - Grupo 02.
 * 14:00-15:30 - Grupo 06.
 * 15:30-17:00 - available, edit with group number
