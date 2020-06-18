@@ -15,7 +15,7 @@
 
 ## Thursday, 2020/07/02
 
-* 09:30-11:00 - available, edit with group number
+* 09:30-11:00 - Grupo 03.
 * 11:00-12:30 - Grupo 07.
 * 14:00-15:30 - Grupo 04.
 * 15:30-17:00 - Grupo 16.
