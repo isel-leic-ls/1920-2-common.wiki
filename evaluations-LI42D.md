@@ -8,12 +8,12 @@
 
 ## Thursday, 2020/07/09
 
-* Grupo 8
-* Grupo 10
-* Grupo 11
+* 10:00-11:30 - Grupo 8
+* 11:30-13:00 - Grupo 10
+* 13:30-15:00 - Grupo 11
 
 ## Friday, 2020/07/10
 
-* Grupo 9
-* Grupo 17
+* 10:00-11:30 - Grupo 9
+* 11:30-13:00 - Grupo 17
 
